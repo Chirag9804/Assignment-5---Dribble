@@ -1,0 +1,545 @@
+@font-face {
+    font-family: Mona;
+    src: url(../font/MonaSans-VariableFont_wdth\,wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Mona;
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+}
+
+.navbar .left {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.navbar .left img {
+    width: 90px;
+    cursor: pointer;
+}
+
+.navbar .nav-menu {
+    display: flex;
+    gap: 30px;
+    font-weight: 600;
+    list-style: none;
+}
+
+.navbar .nav-menu li {
+    font-size: 14px;
+}
+
+.navbar .nav-menu li:hover {
+    color: #dbdbdb;
+    cursor: pointer;
+}
+
+.navbar .right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar .right button {
+    padding: 14px 24px;
+    border-radius: 30px;
+    border: none;
+    background: #000;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navbar .right button:nth-child(1) {
+    background: #fff;
+    color: #000;
+    cursor: pointer;
+}
+
+.navbar .right button:hover {
+    opacity: 0.5;
+}
+
+/* Navbar */
+
+/* Section */
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.hero .hero-left {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero .hero-left .text h1 {
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.hero .hero-left .text p {
+    margin-top: 15px;
+    line-height: 1.2;
+}
+
+.hero .category {
+    margin-top: 10px;
+}
+
+.hero .category .tabs {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero .category .tabs button {
+    width: 120px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    font-family: Mona;
+    font-weight: 600;
+    background: #fff;
+    cursor: pointer;
+}
+
+.hero .category .tabs button:hover {
+    background: #fafafa;
+}
+
+.hero .category .tabs button:nth-child(1) {
+    width: 100px;
+    background: #000;
+    color: #fff;
+}
+
+.hero .category .tabs button span {
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+.hero .search-box {
+    width: 500px;
+    position: relative;
+    margin-top: -15px;
+}
+
+.hero .search-box input {
+    width: 100%;
+    padding: 20px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    background: #f1f1f1;
+    font-weight: 500;
+}
+
+.hero .search-box input:hover {
+    background: #fff;
+    border: 2px solid #FAEBF9;
+}
+
+.hero .search-box button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #EC5E95;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.hero .search-box button:hover {
+    opacity: 0.9;
+}
+
+.hero .search-box button span i {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.hero .popular-tags {
+    margin-top: -10px;
+}
+
+.hero .popular-tags .popular {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.hero .popular-tags .popular span {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.hero .popular-tags .popular a {
+    text-decoration: none;
+    color: #000;
+    font-size: 13px;
+    border: 1px solid #dbdbdb;
+    padding: 8px 15px;
+    border-radius: 30px;
+}
+
+.hero .popular-tags .popular a:hover {
+    background: #f1f1f1;
+}
+
+.hero .hero-right {
+    width: 50%
+}
+
+.hero .hero-right video {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+/* Project Brief */
+
+.full-width {
+    width: 93%;
+    height: 70px;
+    margin: 10px auto;
+    background-color: #f1f1f1;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 15px;
+}
+
+.full-width .brief {
+    display: flex;
+    position: relative;
+}
+
+.full-width .brief span {
+    margin-right: 5px;
+}
+
+.full-width .brief button {
+    font-family: Mona;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 2px solid #dbdbdb;
+    border-radius: 30px;
+    background-color: #fff;
+}
+
+.full-width .brief .new {
+    position: absolute;
+    right: -20px;
+    top: -5px;
+    width: 40px;
+    height: 20px;
+    border-radius: 10px;
+    color: #fff;
+    background-color: #EC5E95;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 4px;
+    text-align: center;
+}
+
+.full-width .text p {
+    font-size: 15px;
+    font-weight: 300;
+}
+
+/* Project Brief */
+
+/* Discover */
+
+.full-wrap {
+    width: 93.4%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.full-wrap .all-sec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.full-wrap .all-sec .all-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+
+.full-wrap .all-sec .all-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.full-wrap .all-sec .all-links a:hover {
+    color: #aaa0a0;
+}
+
+.full-wrap .all-sec select {
+    width: 100px;
+    padding: 9px 18px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.full-wrap .all-sec .all-links a:nth-child(1) {
+    background-color: #f1f1f1;
+    padding: 7px 14px;
+    border-radius: 20px;
+}
+
+.full-wrap .filter button {
+    width: 100px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    font-family: Mona;
+    font-weight: 500;
+    text-align: center;
+}
+
+.full-wrap .filter span {
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+/* Discover */
+
+/* Gallery */
+
+.gallery-sec {
+    padding: 40px;
+}
+
+.gallery-sec .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.gallery-sec .cards .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gallery-sec .cards .card .card-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery-sec .cards .card .card-content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -10px;
+}
+
+.gallery-sec .cards .card .user-info img {
+    width: 20px;
+}
+
+.gallery-sec .cards .card .card-content span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.gallery-sec .cards .card .card-content .pro {
+    width: 30px;
+    height: 20px;
+    background-color: #f1f1f1;
+    border-radius: 3px;
+    font-size: 10px;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-sec .cards .card .user-info {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.gallery-sec .cards .card .card-content .impression {
+    display: flex;
+    gap: 10px;
+}
+
+.gallery-sec .cards .card .card-content .impression span {
+    color: #cac1c1;
+}
+
+/* Gallery */
+
+/* Sign-up */
+
+.sign-up {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.sign-up button {
+    width: 150px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    font-family: Mona;
+    font-weight: 500;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.sign-up button:hover {
+    opacity: 0.8;
+}
+
+/* Sign-up */
+
+/* Brands */
+
+.brands .inner {
+    display: inline;
+
+}
+
+
+
+/* Brands */
+
+/* social */
+
+.social {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.social .logo-2 img {
+    width: 100px;
+    cursor: pointer;
+}
+
+.social ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.social ul li {
+    list-style: none;
+}
+
+.social ul a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.social .social-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social .social-icon span {
+    font-size: 20px;
+}
+
+/* Social */
+
+/* Footer */
+
+.full-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.full-footer .terms {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.full-footer .terms p {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.full-footer .terms .conditions a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.full-footer .others {
+    display: flex;
+    gap: 20px;
+}
+
+.full-footer .others a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* Footer */
